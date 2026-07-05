@@ -19,7 +19,7 @@ local collectedSeen = {}
 local CODE_SEPARATOR = ""
 
 _G.SubmitAfterCount = 1
-_G.SubmitAttempts = 10
+_G.SubmitAttempts = 2
 
 local ScreenGui = nil
 local MainFrame = nil
